@@ -37,12 +37,10 @@ require_once __DIR__ . '/includes/header.php';
                 </form>
 
                 <div class="text-secondary small mt-3">
-                    Usuarios de prueba en <span class="badge text-bg-light border">data/usuarios.txt</span>
+                    Usuario test: <span class="badge text-bg-light border">test</span>
+                    Contraseña: <span class="badge text-bg-light border">pass123</span>
                 </div>
             </div>
-        </div>
-        <div class="text-center text-secondary small mt-3">
-            Tip: si cambias usuarios.txt, no necesitas tocar la base de datos.
         </div>
     </div>
 </div>
